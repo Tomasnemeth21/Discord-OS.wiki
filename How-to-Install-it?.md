@@ -1,0 +1,1 @@
+You need to Install **Vencord** First, after that download the file and drag it to the Themes. once thats done refresh discord. and there you go :)
